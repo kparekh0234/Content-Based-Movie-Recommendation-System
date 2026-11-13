@@ -148,4 +148,5 @@ Open the local URL provided by Streamlit.
 
 ## 👨‍💻 Author
 Kashish Parekh
+
 Developed as a Machine Learning portfolio project.
