@@ -1,0 +1,91 @@
+query_movie,model,rank,recommended_movie,similarity,relevant
+Toy Story,Original,1,Toy Story 2,65.46,1
+Toy Story,Original,2,Toy Story 3,34.99,1
+Toy Story,Original,3,A Bug's Life,30.84,1
+Toy Story,Original,4,Meet the Deedles,28.87,0
+Toy Story,Original,5,Monster House,26.94,0
+Jurassic Park,Original,1,The Lost World: Jurassic Park,52.9,1
+Jurassic Park,Original,2,Jurassic World,40.23,1
+Jurassic Park,Original,3,Jurassic Park III,31.1,1
+Jurassic Park,Original,4,Close Encounters of the Third Kind,29.69,0
+Jurassic Park,Original,5,A.I. Artificial Intelligence,28.38,0
+The Avengers,Original,1,Avengers: Age of Ultron,69.57,1
+The Avengers,Original,2,Ant-Man,45.19,1
+The Avengers,Original,3,Captain America: The Winter Soldier,41.29,1
+The Avengers,Original,4,The Incredible Hulk,38.32,1
+The Avengers,Original,5,Serenity,37.94,0
+Shrek,Original,1,Shrek 2,54.37,1
+Shrek,Original,2,Shrek the Third,33.39,1
+Shrek,Original,3,Puss in Boots,29.34,1
+Shrek,Original,4,"The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",26.72,0
+Shrek,Original,5,Shrek Forever After,25.86,1
+Inception,Original,1,Interstellar,23.39,1
+Inception,Original,2,Memento,22.5,1
+Inception,Original,3,Cypher,22.22,1
+Inception,Original,4,Minority Report,22.21,1
+Inception,Original,5,The Dark Knight Rises,22.19,0
+Titanic,Original,1,Cruel Intentions,26.4,1
+Titanic,Original,2,Fifty Shades of Grey,25.46,0
+Titanic,Original,3,Angel Eyes,25.42,0
+Titanic,Original,4,O,25.08,0
+Titanic,Original,5,Fatal Attraction,25.0,0
+The Dark Knight,Original,1,The Dark Knight Rises,52.07,1
+The Dark Knight,Original,2,Batman Begins,50.64,1
+The Dark Knight,Original,3,Amidst the Devil's Wings,32.2,0
+The Dark Knight,Original,4,The Prestige,25.28,1
+The Dark Knight,Original,5,Code of Honor,24.41,0
+Finding Nemo,Original,1,WALL·E,41.67,1
+Finding Nemo,Original,2,Hey Arnold! The Movie,28.87,1
+Finding Nemo,Original,3,Pooh's Heffalump Movie,28.87,1
+Finding Nemo,Original,4,Ponyo,28.65,1
+Finding Nemo,Original,5,Despicable Me,28.31,1
+Avatar,Original,1,Aliens,35.63,1
+Avatar,Original,2,The Terminator,26.62,1
+Avatar,Original,3,The Abyss,26.28,1
+Avatar,Original,4,X-Men: Days of Future Past,25.88,1
+Avatar,Original,5,Terminator 2: Judgment Day,25.87,1
+Toy Story,Experimental_V2,1,Toy Story 2,51.49,1
+Toy Story,Experimental_V2,2,Toy Story 3,39.53,1
+Toy Story,Experimental_V2,3,Small Soldiers,19.69,1
+Toy Story,Experimental_V2,4,Monster House,17.8,0
+Toy Story,Experimental_V2,5,Pinocchio,17.11,0
+Jurassic Park,Experimental_V2,1,The Lost World: Jurassic Park,45.83,1
+Jurassic Park,Experimental_V2,2,Jurassic World,39.76,1
+Jurassic Park,Experimental_V2,3,Jurassic Park III,30.96,1
+Jurassic Park,Experimental_V2,4,Close Encounters of the Third Kind,19.39,0
+Jurassic Park,Experimental_V2,5,A.I. Artificial Intelligence,16.99,0
+The Avengers,Experimental_V2,1,Avengers: Age of Ultron,57.36,1
+The Avengers,Experimental_V2,2,Ant-Man,38.42,1
+The Avengers,Experimental_V2,3,Captain America: The Winter Soldier,37.28,1
+The Avengers,Experimental_V2,4,Captain America: Civil War,32.73,1
+The Avengers,Experimental_V2,5,Iron Man 2,31.17,1
+Shrek,Experimental_V2,1,Shrek 2,43.71,1
+Shrek,Experimental_V2,2,Puss in Boots,25.24,1
+Shrek,Experimental_V2,3,Shrek the Third,23.33,1
+Shrek,Experimental_V2,4,Shrek Forever After,23.24,1
+Shrek,Experimental_V2,5,"The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",18.1,0
+Inception,Experimental_V2,1,The Dark Knight Rises,14.69,0
+Inception,Experimental_V2,2,Cypher,14.61,1
+Inception,Experimental_V2,3,Memento,14.37,1
+Inception,Experimental_V2,4,Interstellar,14.1,1
+Inception,Experimental_V2,5,Batman Begins,13.73,0
+Titanic,Experimental_V2,1,A Walk to Remember,14.81,1
+Titanic,Experimental_V2,2,Romeo + Juliet,14.59,1
+Titanic,Experimental_V2,3,Aliens,13.78,0
+Titanic,Experimental_V2,4,True Lies,13.03,0
+Titanic,Experimental_V2,5,Cruel Intentions,12.98,1
+The Dark Knight,Experimental_V2,1,The Dark Knight Rises,46.53,1
+The Dark Knight,Experimental_V2,2,Batman Begins,42.11,1
+The Dark Knight,Experimental_V2,3,Batman Forever,25.33,1
+The Dark Knight,Experimental_V2,4,Batman Returns,25.0,1
+The Dark Knight,Experimental_V2,5,Batman,18.72,1
+Finding Nemo,Experimental_V2,1,WALL·E,22.22,1
+Finding Nemo,Experimental_V2,2,Ponyo,16.18,1
+Finding Nemo,Experimental_V2,3,Despicable Me,15.52,1
+Finding Nemo,Experimental_V2,4,Winnie the Pooh,15.11,1
+Finding Nemo,Experimental_V2,5,The Adventures of Pinocchio,14.05,1
+Avatar,Experimental_V2,1,Aliens,28.53,1
+Avatar,Experimental_V2,2,Star Trek Into Darkness,19.16,1
+Avatar,Experimental_V2,3,Alien³,17.33,1
+Avatar,Experimental_V2,4,The Terminator,16.93,1
+Avatar,Experimental_V2,5,Star Wars: Clone Wars: Volume 1,16.25,1

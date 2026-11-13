@@ -1,0 +1,63 @@
+query_movie,recommended_movie,relevant
+Toy Story,Toy Story 2,1
+Toy Story,Toy Story 3,1
+Toy Story,Small Soldiers,1
+Toy Story,Monster House,0
+Toy Story,Pinocchio,0
+Jurassic Park,The Lost World: Jurassic Park,1
+Jurassic Park,Jurassic World,1
+Jurassic Park,Jurassic Park III,1
+Jurassic Park,Close Encounters of the Third Kind,0
+Jurassic Park,A.I. Artificial Intelligence,0
+The Avengers,Avengers: Age of Ultron,1
+The Avengers,Ant-Man,1
+The Avengers,Captain America: The Winter Soldier,1
+The Avengers,Captain America: Civil War,1
+The Avengers,Iron Man 2,1
+Shrek,Shrek 2,1
+Shrek,Puss in Boots,1
+Shrek,Shrek the Third,1
+Shrek,Shrek Forever After,1
+Shrek,"The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",0
+Inception,The Dark Knight Rises,0
+Inception,Cypher,1
+Inception,Memento,1
+Inception,Interstellar,1
+Inception,Batman Begins,0
+Titanic,A Walk to Remember,1
+Titanic,Romeo + Juliet,1
+Titanic,Aliens,0
+Titanic,True Lies,0
+Titanic,Cruel Intentions,1
+The Dark Knight,The Dark Knight Rises,1
+The Dark Knight,Batman Begins,1
+The Dark Knight,Batman Forever,1
+The Dark Knight,Batman Returns,1
+The Dark Knight,Batman,1
+Finding Nemo,WALL·E,1
+Finding Nemo,Ponyo,1
+Finding Nemo,Despicable Me,1
+Finding Nemo,Winnie the Pooh,1
+Finding Nemo,The Adventures of Pinocchio,1
+Avatar,Aliens,1
+Avatar,Star Trek Into Darkness,1
+Avatar,Alien³,1
+Avatar,The Terminator,1
+Avatar,Star Wars: Clone Wars: Volume 1,1
+Toy Story,A Bug's Life,1
+Toy Story,Meet the Deedles,0
+The Avengers,The Incredible Hulk,1
+The Avengers,Serenity,0
+Inception,Minority Report,1
+Titanic,Fifty Shades of Grey,0
+Titanic,Angel Eyes,0
+Titanic,O,0
+Titanic,Fatal Attraction,0
+The Dark Knight,Amidst the Devil's Wings,0
+The Dark Knight,The Prestige,1
+The Dark Knight,Code of Honor,0
+Finding Nemo,Hey Arnold! The Movie,1
+Finding Nemo,Pooh's Heffalump Movie,1
+Avatar,The Abyss,1
+Avatar,X-Men: Days of Future Past,1
+Avatar,Terminator 2: Judgment Day,1

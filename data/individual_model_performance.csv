@@ -1,0 +1,19 @@
+model,movie,relevant_recommendations,total_recommendations,precision_at_5
+Experimental_V2,Avatar,5,5,1.0
+Experimental_V2,Finding Nemo,5,5,1.0
+Experimental_V2,Inception,3,5,0.6
+Experimental_V2,Jurassic Park,3,5,0.6
+Experimental_V2,Shrek,4,5,0.8
+Experimental_V2,The Avengers,5,5,1.0
+Experimental_V2,The Dark Knight,5,5,1.0
+Experimental_V2,Titanic,3,5,0.6
+Experimental_V2,Toy Story,3,5,0.6
+Original,Avatar,5,5,1.0
+Original,Finding Nemo,5,5,1.0
+Original,Inception,4,5,0.8
+Original,Jurassic Park,3,5,0.6
+Original,Shrek,4,5,0.8
+Original,The Avengers,4,5,0.8
+Original,The Dark Knight,3,5,0.6
+Original,Titanic,1,5,0.2
+Original,Toy Story,3,5,0.6

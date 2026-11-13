@@ -1,0 +1,3 @@
+model,total_relevant,total_recommendations,average_precision,precision_percentage
+Experimental_V2,36,45,0.8,80.0
+Original,32,45,0.7111111111111111,71.11
