@@ -1,42 +1,13 @@
-# Python virtual environment
 .venv/
 venv/
 env/
-
-# Local backups
-backup/
-
-# Python cache files
 __pycache__/
 *.py[cod]
-*$py.class
-
-# Generated datasets and raw dataset files
-data/*.csv
-!data/evaluation_labels.csv
-!data/individual_model_performance.csv
-!data/model_comparison_results.csv
-!data/model_performance_summary.csv
-
-# Environment variables and secrets
 .env
 .env.*
-!.env.example
 .streamlit/secrets.toml
-
-# Streamlit cache
-.streamlit/cache/
-
-# Logs and temporary files
-*.log
-*.tmp
-*.bak
-
-# Operating system files
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# IDE settings
 .vscode/
 .idea/
+backup/
+data/tmdb_5000_movies.csv
+data/tmdb_5000_credits.csv
